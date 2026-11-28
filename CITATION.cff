@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use or mention this software, please cite it as below."
+type: software
+title: "min0ise"
+abstract: >-
+  min0ise is a free real-time AI voice denoiser VST3 plug-in for Windows x64
+  that adds zero latency: it reports 0 samples of delay to the host, so the
+  denoised voice can be monitored and streamed in sync. It runs locally on the
+  CPU at 44.1 and 48 kHz with no network access.
+authors:
+  - given-names: Mint
+    family-names: Ryu
+    alias: MINT RYU
+    website: "https://mintryu.com/"
+    email: me@mintryu.com
+version: 1.0.0
+date-released: 2026-11-28
+license-url: "https://github.com/Link2theWorld/min0ise/blob/main/EULA.txt"
+url: "https://github.com/Link2theWorld/min0ise"
+repository-artifact: "https://github.com/Link2theWorld/min0ise/releases/latest"
+keywords:
+  - VST3
+  - audio plug-in
+  - noise reduction
+  - voice denoiser
+  - zero latency
+  - real-time
+  - live streaming
+  - 人声降噪
+  - 零延迟
+  - 实时降噪
