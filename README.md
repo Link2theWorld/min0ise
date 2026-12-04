@@ -105,3 +105,9 @@ Free for personal, educational and academic research use. Commercial use is not 
 个人、教学和学术研究等非商业用途免费，禁止商用，见 [EULA.txt](EULA.txt)。“iZotope”和“RX”是其所有者的商标，这里只用于说明对比对象。
 
 This repository hosts releases only. · [Author / 作者 Mint Ryu](https://mintryu.com/)
+
+## 联系 · Contact
+
+问题和建议请提 [Issue](https://github.com/Link2theWorld/min0ise/issues)，也欢迎 Pull Request；其他事情请发邮件到 [i@fand.dev](mailto:i@fand.dev)。
+
+Questions and suggestions: open an [issue](https://github.com/Link2theWorld/min0ise/issues); pull requests are welcome. Anything else: [i@fand.dev](mailto:i@fand.dev).
